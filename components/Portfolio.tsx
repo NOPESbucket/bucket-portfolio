@@ -43,10 +43,10 @@ export default function Portfolio() {
             <section className="hero">
                 <p className="hero-tag">// Game Developer - Programmer - Scripter</p>
                 <h1 className="hero-title">
-                    Building things I'm <em>passionate.</em>
+                    Creating art with <em>software.</em>
                 </h1>
                 <p className="hero-sub">
-                    I build games and software with love because I trully care about the art I create in the process.
+                    I build games and software with love because I truly care about the art I create in the process.
                 </p>
                 <div className="hero-cta">
                     <Button href="/projects">View Work</Button>
@@ -61,10 +61,11 @@ export default function Portfolio() {
                 <p className="section-label reveal">// About</p>
                 <h2 className="section-title reveal">A little about me</h2>
                 <p className="reveal" style={{ color: "var(--muted)", lineHeight: 1.8, maxWidth: "56ch", fontSize: "1rem" }}>
-                    <b>Roblox</b> Full-stack developer who is really passionate about his work. My main specialty is programming.
-                    Used Luau and Roblox Engine for 3.5 years. I developed a lot of stuff using just Roblox alone, so I'm quite familiar 
-                    with the Engine and it's OpenCloud coutnerpart. I also do stuff outside of just Roblox, that being: WEB, Java Development and developing games (2D & 3D) using Godot Engine.
-                    I can work using just Roblox Studio, but also through Rojo/Argon & Git.
+                    I'm a <b>Roblox</b> full-stack developer who is really passionate about his work. My main specialty is programming.
+                    I have used Luau and the Roblox Engine for 3.5 years. I developed a lot of systems using Roblox, so I'm quite familiar
+                    with the engine and its OpenCloud counterpart as well. I also develop outside of Roblox, including web development,
+                    Java development, and creating games (2D & 3D) using the Godot Engine.
+                    I can work using Roblox Studio alone, as well as through Rojo/Argon & Git.
                 </p>
                 <div className="skills-wrap">
                     {skills.map(s => <SkillPill key={s}>{s}</SkillPill>)}
