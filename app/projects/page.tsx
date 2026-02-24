@@ -127,7 +127,6 @@ const projects: Project[] = [
         year: "2023",
         month: "June",
         role: "Game Developer",
-        link: "https://www.roblox.com/games/128201067634073/Voxel-Game",
         img: "/images/terrain_gen1.png",
     },
     {
@@ -142,7 +141,6 @@ const projects: Project[] = [
         year: "2025",
         month: "September",
         role: "Game Developer",
-        link: "https://www.roblox.com/games/128201067634073/Voxel-Game",
         img: "/images/raytracing2.png",
     },
     {

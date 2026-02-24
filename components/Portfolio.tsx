@@ -63,7 +63,7 @@ export default function Portfolio() {
                 <p className="reveal" style={{ color: "var(--muted)", lineHeight: 1.8, maxWidth: "56ch", fontSize: "1rem" }}>
                     <b>Roblox</b> Full-stack developer who is really passionate about his work. My main specialty is programming.
                     Used Luau and Roblox Engine for 3.5 years. I developed a lot of stuff using just Roblox alone, so I'm quite familiar 
-                    with the Engine and it's OpenCloud coutnerpart also. I also do stuff outside of just Roblox, that being: WEB, Java Development and developing games (2D & 3D) using Godot Engine.
+                    with the Engine and it's OpenCloud coutnerpart. I also do stuff outside of just Roblox, that being: WEB, Java Development and developing games (2D & 3D) using Godot Engine.
                     I can work using just Roblox Studio, but also through Rojo/Argon & Git.
                 </p>
                 <div className="skills-wrap">
