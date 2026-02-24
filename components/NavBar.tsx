@@ -1,4 +1,9 @@
-export default function NavBar({ logo = "NB", links = [] }) {
+type NavLink = {
+    label: string;
+    href: string;
+};
+
+export default function NavBar({ logo = "NB", links = [] }: { logo?: string; links?: NavLink[] }) {
     return (
         <nav className="nav">
             <a href="/" className="nav-logo">{logo}</a>

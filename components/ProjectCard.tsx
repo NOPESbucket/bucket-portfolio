@@ -1,4 +1,14 @@
-export default function ProjectCard({ num, tag, title, desc, img, index = 0 }) {
+type ProjectCardProps = {
+    num: number;
+    tag: string;
+    title: string;
+    desc: string;
+    img?: string;
+    index?: number;
+    arrowSide?: "left" | "right";
+};
+
+export default function ProjectCard({ num, tag, title, desc, img, index = 0, arrowSide = "right" }: ProjectCardProps) {
     return (
         <div
             className="project-card reveal"
@@ -14,7 +24,7 @@ export default function ProjectCard({ num, tag, title, desc, img, index = 0 }) {
             {tag && <div className="card-tag">{tag}</div>}
             <h3 className="card-title">{title}</h3>
             <p className="card-desc">{desc}</p>
-            <span className="card-arrow">-&gt;</span>
+            <span className="card-arrow" style={{ [arrowSide]: "2rem" }}>-&gt;</span>
         </div>
     );
 }
